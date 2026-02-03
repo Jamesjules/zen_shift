@@ -1,0 +1,25 @@
+Privacy Policy for Zen Shift
+
+Last Updated: February 3, 2026
+
+Introduction Zen Shift ("the App") is committed to protecting your privacy. This Privacy Policy explains how the App handles information. Because Zen Shift is designed as an offline-first experience, we do not collect, store, or share your personal information on any external servers.
+
+1. Data Collection and Usage
+
+    Personal Data: The App does not collect any personally identifiable information (such as name, email, or phone number).
+
+    Local Storage: The App uses an SQLite database (sqflite) to store quotes and your "Bookmarked" favorites. This data remains strictly on your device.
+
+    Background Processing: The App uses Workmanager to update your home screen widget periodically. This process occurs locally on your device and does not communicate with the internet.
+
+2. Permissions
+
+    Storage/Media: When you use the "Share Image" feature, the App temporarily saves a screenshot to your device's local cache so it can be passed to the Android share sheet.
+
+    Background Execution: Used to update the Home Widget according to your settings.
+
+3. Third-Party Sharing We do not share any data with third parties. Sharing only occurs when you explicitly initiate a "Share" action to send a quote or image to another app of your choice (e.g., WhatsApp, Instagram).
+
+4. Data Retention and Deletion All data is stored locally. If you uninstall the App, all stored data (including your bookmarks) will be automatically deleted by the Android system.
+
+5. Contact If you have questions about this policy, you may contact the developer.
